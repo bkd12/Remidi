@@ -14,11 +14,11 @@
    Hypervisor yang mengelola sumber daya fisik
 
 ## Keunggulan IaaS
-- 💰 **Penghematan Biaya**: Eliminasi investasi hardware awal
-- 🚀 **Elastisitas**: Scale up/down sumber daya dalam hitungan menit
-- 🔒 **Keamanan**: Proteksi fisik data center tingkat enterprise
-- 🌐 **Akses Global**: Deploy infrastruktur di berbagai region dunia
-- 🛡️ **Disaster Recovery**: Replikasi otomatis antar zona/region
+-  **Penghematan Biaya**: Eliminasi investasi hardware awal
+-  **Elastisitas**: Scale up/down sumber daya dalam hitungan menit
+-  **Keamanan**: Proteksi fisik data center tingkat enterprise
+-  **Akses Global**: Deploy infrastruktur di berbagai region dunia
+-  **Disaster Recovery**: Replikasi otomatis antar zona/region
 
 ## Use Case Populer
 - **Development & Testing Environment**  
